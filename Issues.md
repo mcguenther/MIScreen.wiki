@@ -1,11 +1,16 @@
 "particular issues you faced during your project"
 
-Running ARToolkit with a minimum amount of documentation. We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github.
+#### Running ARToolkit with a minimum amount of documentation
+We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github.
 
-Matrix libraries for Android. We assumed that this would be a solved problem. After a lot of research we settled with the [Efficient Java Matrix Library](ejml.org).
+#### Matrix libraries for Android
+We assumed that this would be a solved problem. After a lot of research we settled with the [Efficient Java Matrix Library](ejml.org).
 
-Incompatible coordinate systems. The ARToolkit marker coordinate system is another one than the implicitly given transformation coordinate system which is again another one than the internally used coordinate system for manipulation of Androids ImageView class.
+#### Incompatible coordinate systems
+The ARToolkit marker coordinate system is another one than the implicitly given transformation coordinate system which is again another one than the internally used coordinate system for manipulation of Androids ImageView class.
 
-Computing arbitrarily orientiented bounding boxes. [...]
+#### Computing arbitrarily orientiented bounding boxes
+[...]
 
-Android inter-device communication. Out first approach was to use WifiDirect to enable all devices to communicate with each other without the need of a shared wireless access point. During development we realized that Androids WifiDirect implementation is unreliable at best, but more likely unusable in scenario where devices from different hardware vendors are used. We settled for a common shared access point and using the Android Network Discovery for advertising the Hosts service in the local network.
+#### Android inter-device communication
+Our first approach was to use WifiDirect to enable all devices to communicate with each other without the need of a shared wireless access point. During development we realized that Androids WifiDirect implementation is unreliable at best, but more likely unusable in scenario where devices from different hardware vendors are used. We settled for a common shared access point and using the Android Network Discovery for advertising the Hosts service in the local network.
