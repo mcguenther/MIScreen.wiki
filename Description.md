@@ -1,4 +1,8 @@
-"high-level description of your implementation (e.g. flowchart)"
+"high-level description of your implementation (e.g. flowchart)
+
+just use Markdown and put it into the Wiki of your
+Github repository; what I would like you to focus on in the docs is how
+you integrated ARToolkit and what issues you had."
 
 ![presentation slide](https://raw.githubusercontent.com/mcguenther/MIScreen/master/presentation/presentation-05.png)
 
