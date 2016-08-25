@@ -4,7 +4,7 @@
 We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github.
 
 #### Matrix libraries for Android
-We assumed that this would be a solved problem. After a lot of research we settled with the [Efficient Java Matrix Library](ejml.org).
+We assumed that this would be a solved problem. After a lot of research, Java libraries that were incompatible with android and several libraries that were in fact C libs with an Java wrapper, we settled with the native [Efficient Java Matrix Library](ejml.org).
 
 #### Incompatible coordinate systems
 The ARToolkit marker coordinate system is another one than the implicitly given transformation coordinate system which is again another one than the internally used coordinate system for manipulation of Androids ImageView class.
