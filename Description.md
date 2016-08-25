@@ -17,3 +17,7 @@ Host computes bounding box and fits image to box
 Host returns Clients position in 2D space and image position to Client
 
 Client computes own position on the image
+
+# ARToolkit
+
+Due to the nearly nonexistant documentation of ARToolkit for Android phones it is recommended to follow the given example projects. To integrate ARToolkit we had to download the android source and build NIO headers. The documentation fragments hint to the option to dynamically link an Android Studio Module to the Android Studio Project but we were not able to find references how to do this successfully. Instead we opted for the approach that some of the given example projects used and integrated the whole ARToolkit core as an own project to our project and named that the 'base lib'. The gradle script references the base lib project as a dependency and builds it alongside the app.
