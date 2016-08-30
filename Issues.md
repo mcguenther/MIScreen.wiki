@@ -12,6 +12,13 @@ We assumed that this would be a solved problem. After a lot of research, Java li
 #### Incompatible coordinate systems
 The ARToolkit marker coordinate system is another one than the implicitly given transformation coordinate system which is again another one than the internally used coordinate system for manipulation of Androids ImageView class.
 
+#### ARToolkit Accuracy
+
+![log1](https://github.com/mcguenther/MIScreen/blob/master/analysis/plot.png)
+![log2](https://github.com/mcguenther/MIScreen/blob/master/analysis/plot2.png)
+
+Actual Z-Axis value: 45. There was no camera movement in X or Y axis while testing.
+
 #### Computing arbitrarily orientiented bounding boxes
 [...]
 
