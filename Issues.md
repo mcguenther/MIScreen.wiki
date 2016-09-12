@@ -4,7 +4,9 @@
 We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github.
 
 #### Calibration
-ARToolkit relies on camera calibration data which is aspect ratio and resolution dependent. Even though the documentation fragments state that only aspect ratio needs to be considered, on low-quality front cameras resolution was an issue too.
+ARToolkit relies on camera calibration data which is dedependent on aspect ratio and resolution. Even though the documentation fragments state that only aspect ratio needs to be considered, resolution was an issue, too, on low-quality front cameras.
+
+In addition, the calibration data is fetched from a server which is managed by ARToolkit. The quality of the calibration could therefore not be guaranteed. It was, however, possible to contribute by sending own calibration data for an owned device, which was possible with the use of a dedicated app. Unfortunately, this app exhibited such a slow-responding UI that it was nearly imposible to tell at which point of time a calibration image was captured and whether it was sharp.
 
 #### Matrix libraries for Android
 We assumed that this would be a solved problem. After a lot of research, Java libraries that were incompatible with android and several libraries that were in fact C libs with an Java wrapper, we settled with the native [Efficient Java Matrix Library](ejml.org).
