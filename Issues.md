@@ -28,7 +28,7 @@ However, we experienced that only the inverse of that matrix yielded realistic r
 Physically measured Z-Axis value: 45. There was no camera movement in X or Y axis while testing.
 
 #### Computing arbitrarily orientiented bounding boxes (AOBBs)
-To test for correctness of a calculated AOBB, being being able to rely on a stable input (the position of all corners of all devices) is helpful. Since our input data was highly intable, we first had to check the input data thoroughly before we could try to validate the computed result. It still is rather cumbersome to try to imagine both the position of the input vertices and a rotated rectangle; therefore, we recommend to implementing a visualization step.
+To test for correctness of a calculated AOBB, being being able to rely on a stable input (the position of all corners of all devices) is helpful. Since our input data was highly intable, we first had to check the input data thoroughly before we could try to validate the computed result. It still is rather cumbersome to try to imagine both the position of the input vertices and a rotated rectangle; therefore, we recommend implementing a visualization step.
 
 #### Android inter-device communication
 Our first approach was to use WifiDirect to enable all devices to communicate with each other without the need of a shared wireless access point. During development we realized that Androids WifiDirect implementation is unreliable at best, but rather unusable in scenarios where devices from different hardware vendors are used. We settled for a common shared access point and uesed the Android Network Discovery for advertising the Hosts service in the local network.
