@@ -25,10 +25,11 @@ However, we experienced that only the inverse of that matrix yielded results tha
 
 #### ARToolkit Accuracy
 
+The most profund problem we encountered were unreliable tracking results from ARToolkit.
+Front facing camera was used, physically measured Z-Axis value: 45. There was no camera movement in X or Y axis while testing.
+
 ![log1](https://github.com/mcguenther/MIScreen/blob/master/analysis/plot.png)
 ![log2](https://github.com/mcguenther/MIScreen/blob/master/analysis/plot2.png)
-
-Physically measured Z-Axis value: 45. There was no camera movement in X or Y axis while testing.
 
 #### Computing arbitrarily orientiented bounding boxes (AOBBs)
 To test for correctness of a calculated AOBB, being being able to rely on a stable input (the position of all corners of all devices) is helpful. Since our input data was highly intable, we first had to check the input data thoroughly before we could try to validate the computed result. It still is rather cumbersome to try to imagine both the position of the input vertices and a rotated rectangle; therefore, we recommend implementing a visualization step.
