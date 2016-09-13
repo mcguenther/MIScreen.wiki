@@ -23,8 +23,12 @@ However, we experienced that only the inverse of that matrix yielded results tha
 ![c1](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem1.png)
 transformation in between coordinate systems in 3D space
 
+***
+
 ![c2](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem2.png)
 and simplified to 2D space
+
+***
 
 ![c3](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem3.png)
 general coordinate system origins
