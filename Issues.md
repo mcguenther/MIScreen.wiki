@@ -1,4 +1,4 @@
-"particular issues you faced during your project"
+> particular issues you faced during your project
 
 #### Running ARToolkit with a minimum amount of documentation
 We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github.
