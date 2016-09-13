@@ -20,6 +20,9 @@ The ARToolkit marker coordinate system is another one than the implicitly given 
 
 However, we experienced that only the inverse of that matrix yielded realistic results, suggesting that the matrix actually describes the position of the camera in the coordinate system of the marker.
 
+![c1](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem1.jpg)
+![c2](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem2.jpg)
+
 #### ARToolkit Accuracy
 
 ![log1](https://github.com/mcguenther/MIScreen/blob/master/analysis/plot.png)
