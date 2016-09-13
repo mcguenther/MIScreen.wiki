@@ -1,4 +1,4 @@
-"differences between your implementation and the original paper"
+> differences between your implementation and the original paper
 
 The original paper uses a series of simplifications to hide calculations and problems from the user: the image is not fitted to fill the whole screen, instead the user is required to move and zoom the image to his needs. In addition, just two different devices are used with fixed pixel densities (Apples @1x resolution).
 
