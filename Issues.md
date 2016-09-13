@@ -18,7 +18,7 @@ The ARToolkit marker coordinate system is another one than the implicitly given 
 
 [Documentation pages from the early days of ARToolkit](https://www.hitl.washington.edu/artoolkit/documentation/cs.htm) describe the transformation matrix that is one result of the marker tracking as "the position of the marker in the camera coordinate system". 
 
-However, we experienced that only the inverse of that matrix yielded realistic results, suggesting that the matrix actually describes the position of the camera in the coordinate system of the marker.
+However, we experienced that only the inverse of that matrix yielded results that suggested that the matrix actually describes the position of the camera in the coordinate system of the marker.
 
 ![c1](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem1.jpg)
 ![c2](https://github.com/mcguenther/MIScreen/blob/master/presentation/coordinatesystem2.jpg)
