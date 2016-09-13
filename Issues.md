@@ -1,7 +1,7 @@
 > particular issues you faced during your project
 
 #### Running ARToolkit with a minimum amount of documentation
-We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github.
+We needed to rely on code samples found in other projects that use ARToolkit and hosted their source code on github. More about this issue can be found in the project description.
 
 #### Calibration
 ARToolkit relies on camera calibration data which is dedependent on aspect ratio and resolution. Even though the documentation fragments state that only aspect ratio needs to be considered, resolution was an issue, too, on low-quality front cameras.
